@@ -1,0 +1,112 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #434950;
+    padding: 40px;
+}
+
+/* Título */
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: white;
+}
+
+/* Formulário */
+.form {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+}
+
+input {
+    width: 40%;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    outline: none;
+}
+
+input:focus {
+    border-color: #4f46e5;
+}
+
+/* Restante do JS */
+
+button {
+    padding: 10px 14px;
+    border: none;
+    border-radius: 6px;
+    background-color: #000000;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #ffffff;
+    color: black;
+}
+
+/* Lista */
+.listcss {
+    display: flex;
+    justify-content: center;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 25px;
+    width: 100%;
+}
+
+/* Item da lista */
+li {
+    background: #f9fafb;
+    width: 575px;
+    padding: 10px 12px;
+    margin: 0 auto 10px auto;
+    border-radius: 6px;
+
+    display: flex;
+    align-items: center;
+
+    box-shadow: 0 1px 4px rgba(0,0,0,0.05);
+}
+
+/* Botão Concluir (primeiro botão dentro do li) */
+li button:first-of-type {
+    background-color: #22c55e; /* verde */
+    margin-left: 10px;
+}
+
+/* Botão Excluir (segundo botão dentro do li) */
+li button:last-of-type {
+    background-color: #ef4444; /* vermelho */
+    margin-left: 8px;
+}
+
+/* Primeiro botão (Concluir) */
+li button:first-of-type:hover {
+    background-color: #16a34a; /* verde escuro */
+}
+
+/* Segundo botão (Excluir) */
+li button:last-of-type:hover {
+    background-color: #b91c1c; /* vermelho escuro */
+}
+
+li button:first-of-type {
+    margin-left: auto;
+}
+
+/* Tarefa concluída */
+.completed {
+    text-decoration: line-through;
+    color: gray;
+}
